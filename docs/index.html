@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WASL VPN — تحميل التطبيق</title>
+<meta name="description" content="WASL VPN: تطبيق أندرويد بسيط لتشغيل كونفج dnstt، بدون إعلانات. حمّل أحدث نسخة.">
+<meta name="theme-color" content="#04120C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A1E'/%3E%3Cpath d='M12 20 L20 44 L27 28 L32 40' fill='none' stroke='%233B82F6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ctext x='36' y='38' font-family='Arial' font-size='13' font-weight='bold' fill='%23fff'%3EVPN%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#04120C;
+    --bg2:#0A2A1E;
+    --card:#0B2519;
+    --line:rgba(62,227,155,.16);
+    --txt:#EAF6F0;
+    --muted:#9DB8AC;
+    --green:#35E39B;
+    --blue:#3B82F6;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic","Droid Arabic Naskh",Arial,sans-serif;
+    color:var(--txt);
+    background:
+      radial-gradient(120% 60% at 50% 0%, #0E3A29 0%, rgba(14,58,41,0) 60%),
+      linear-gradient(180deg, var(--bg) 0%, #061A12 45%, var(--bg2) 100%);
+    background-attachment:fixed;
+    line-height:1.75;
+    font-size:17px;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:24px 18px 40px}
+  header{text-align:center;padding:8px 0 20px}
+  .mark{
+    width:88px;height:88px;border-radius:22px;display:inline-block;
+    box-shadow:0 10px 30px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.06);
+  }
+  h1{font-size:30px;margin:14px 0 6px;letter-spacing:.5px}
+  .tag{margin:0;color:var(--muted);font-size:16px}
+  .cta{margin:22px 0 10px}
+  .btn{
+    display:block;text-align:center;text-decoration:none;
+    background:linear-gradient(180deg,#3BF0A6,#22C783);
+    color:#04231A;font-weight:800;font-size:20px;
+    padding:18px 16px;border-radius:16px;
+    box-shadow:0 10px 24px rgba(53,227,155,.28);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:translateY(1px)}
+  .meta{text-align:center;color:var(--muted);font-size:14px;margin:12px 0 0}
+  .meta b{color:var(--txt);font-weight:600}
+  .allrel{display:block;text-align:center;color:var(--green);font-size:14px;margin-top:8px;text-decoration:none}
+  section{margin-top:30px}
+  h2{font-size:19px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:6px;height:20px;border-radius:3px;background:var(--green);display:inline-block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{
+    counter-increment:s;position:relative;
+    padding:14px 46px 14px 0;border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  ol.steps li:last-child{border-bottom:0}
+  ol.steps li::before{
+    content:counter(s);
+    position:absolute;right:0;top:14px;
+    width:30px;height:30px;border-radius:10px;
+    background:rgba(53,227,155,.12);color:var(--green);
+    font-weight:800;font-size:15px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ol.steps b{display:block;margin-bottom:2px}
+  ol.steps span{color:var(--muted);font-size:15px}
+  ul.feat{list-style:none;margin:0;padding:0}
+  ul.feat li{
+    padding:12px 30px 12px 0;position:relative;border-bottom:1px solid rgba(255,255,255,.06);
+    font-size:16px;
+  }
+  ul.feat li:last-child{border-bottom:0}
+  ul.feat li::before{
+    content:"";position:absolute;right:2px;top:20px;width:14px;height:8px;
+    border-right:2.5px solid var(--green);border-bottom:2.5px solid var(--green);
+    transform:rotate(45deg);
+  }
+  .note{
+    margin-top:18px;font-size:15px;color:var(--muted);
+    background:rgba(53,227,155,.06);border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;
+  }
+  footer{margin-top:34px;text-align:center;color:#7E9A8D;font-size:13px}
+  footer a{color:#8FBFA9}
+  a{color:var(--green)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="mark" viewBox="0 0 96 96" role="img" aria-label="WASL VPN">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0F4430"/>
+          <stop offset="1" stop-color="#06190F"/>
+        </linearGradient>
+      </defs>
+      <rect width="96" height="96" rx="24" fill="url(#g)"/>
+      <path d="M22 24 L33 56 L48 30 L63 56 L74 24" fill="none" stroke="#3B82F6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="48" y="76" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#FFFFFF">VPN</text>
+      <rect x="28" y="84" width="40" height="1.5" fill="#FFFFFF" opacity=".55"/>
+    </svg>
+    <h1>WASL VPN</h1>
+    <p class="tag">تطبيق أندرويد بسيط لتشغيل كونفج dnstt، بدون إعلانات.</p>
+  </header>
+
+  <div class="cta">
+    <a class="btn" href="https://github.com/walidkishk/ledo-vpn/releases/latest/download/LEDO-VPN-latest.apk" rel="nofollow">تحميل التطبيق</a>
+    <p class="meta">الإصدار <b>1.37</b> · الحجم <b>11 ميجا</b> · أندرويد <b>5.0</b> وأحدث</p>
+    <a class="allrel" href="https://github.com/walidkishk/ledo-vpn/releases">كل الإصدارات على GitHub</a>
+  </div>
+
+  <section>
+    <h2>خطوات التركيب</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>نزّل الملف</b><span>اضغط زر «تحميل التطبيق» فوق، واستنى التنزيل يخلص.</span></li>
+        <li><b>افتح الملف واسمح بالتثبيت</b><span>لو النظام قال إن التثبيت من مصدر غير معروف، اختار «السماح» للتطبيق اللي فتح الملف (المتصفح أو مدير الملفات) وكمّل التثبيت.</span></li>
+        <li><b>افتح WASL VPN</b><span>بعد التثبيت افتح التطبيق من الشاشة.</span></li>
+        <li><b>ضيف الكونفج بتاعك</b><span>روح لصفحة البيانات، اضغط «+»، وضيف الكونفج (ملف <code>.wvpn</code> أو <code>.json</code> أو <code>.txt</code>، أو اكتب بيانات السيرفر). تقدر تحفظ أكتر من حساب وتختار بينهم.</span></li>
+        <li><b>اتصل</b><span>ارجع للرئيسية واضغط زرار الاتصال. أول مرة النظام هيطلب إذن الـ VPN، وافق عليه.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>إيه اللي في التطبيق</h2>
+    <div class="card">
+      <ul class="feat">
+        <li>يشغّل كونفج dnstt على أندرويد 5.0 وأحدث، 32 بت و64 بت.</li>
+        <li>من غير إعلانات.</li>
+        <li>أكتر من حساب محفوظ، وتختار اللي انت عايزه.</li>
+        <li>شاشة واحدة: زرار اتصال وإيقاف، والبيانات، والسجل.</li>
+        <li>بيجرب المسار المباشر (SSH) الأول، ولو مش متاح بيرجع لنفق الـ DNS.</li>
+        <li>زر تحديث جوه التطبيق بيجيب أحدث نسخة لوحده.</li>
+        <li>السجل بيقول المسار اللي مشي عليه والبينج، وقياس سرعه تلقائي بعد الاتصال.</li>
+      </ul>
+    </div>
+    <p class="note">التطبيق بيشتغل بالكونفج بتاعك انت، ومحتاج كونفج dnstt شغال عشان يتصل.</p>
+  </section>
+
+  <footer>
+    <p>WASL VPN · <a href="https://github.com/walidkishk/ledo-vpn">الكود والإصدارات على GitHub</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
