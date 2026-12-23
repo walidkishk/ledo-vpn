@@ -10,13 +10,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta property="og:title" content="Velox Tunnel — تحميل التطبيق">
 <meta property="og:description" content="تطبيق أندرويد بسيط لتشغيل ملف إعداد dnstt، بدون إعلانات.">
-<meta property="og:url" content="https://walidkishk.github.io/velox-vpn/">
+<meta property="og:url" content="https://walidkishk.github.io/velox-tunnel/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://walidkishk.github.io/velox-vpn/icon-512.png">
+<meta property="og:image" content="https://walidkishk.github.io/velox-tunnel/icon-512.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Velox Tunnel — تحميل التطبيق">
 <meta name="twitter:description" content="تطبيق أندرويد بسيط لتشغيل ملف إعداد dnstt، بدون إعلانات.">
-<meta name="twitter:image" content="https://walidkishk.github.io/velox-vpn/icon-512.png">
+<meta name="twitter:image" content="https://walidkishk.github.io/velox-tunnel/icon-512.png">
 <style>
   :root{
     --bg:#000000;
@@ -119,9 +119,9 @@
   </header>
 
   <div class="cta">
-    <a class="btn" id="dl" href="https://github.com/walidkishk/velox-vpn/releases/latest/download/LEDO-VPN-latest.apk" rel="nofollow">تحميل التطبيق</a>
+    <a class="btn" id="dl" href="https://github.com/walidkishk/velox-tunnel/releases/latest/download/LEDO-VPN-latest.apk" rel="nofollow">تحميل التطبيق</a>
     <p class="meta" id="verline">أحدث نسخة · أندرويد <b>5.0</b> وأحدث</p>
-    <a class="allrel" href="https://github.com/walidkishk/velox-vpn/releases">كل الإصدارات على GitHub</a>
+    <a class="allrel" href="https://github.com/walidkishk/velox-tunnel/releases">كل الإصدارات على GitHub</a>
   </div>
 
   <section>
@@ -154,7 +154,7 @@
   </section>
 
   <footer>
-    <p>Velox Tunnel · <a href="https://github.com/walidkishk/velox-vpn">الكود والإصدارات على GitHub</a></p>
+    <p>Velox Tunnel · <a href="https://github.com/walidkishk/velox-tunnel">الكود والإصدارات على GitHub</a></p>
   </footer>
 
 </div>
@@ -165,7 +165,7 @@
   var done=false;
   var ctl=window.AbortController?new AbortController():null;
   var timer=setTimeout(function(){ if(!done && ctl) ctl.abort(); }, 4500);
-  fetch('https://api.github.com/repos/walidkishk/velox-vpn/releases/latest', ctl?{signal:ctl.signal}:{})
+  fetch('https://api.github.com/repos/walidkishk/velox-tunnel/releases/latest', ctl?{signal:ctl.signal}:{})
     .then(function(r){ if(!r.ok) throw 0; return r.json(); })
     .then(function(j){
       var tag=String(j.tag_name||'').replace(/^v/i,'');
