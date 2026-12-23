@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WASL VPN — تحميل التطبيق</title>
-<meta name="description" content="WASL VPN: تطبيق أندرويد بسيط لتشغيل كونفج dnstt، بدون إعلانات. حمّل أحدث نسخة.">
+<meta name="description" content="WASL VPN: تطبيق أندرويد بسيط لتشغيل ملف إعداد dnstt، بدون إعلانات. حمّل أحدث نسخة.">
 <meta name="theme-color" content="#04120C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A1E'/%3E%3Cpath d='M13 16 L21 38 L32 21 L43 38 L51 16' fill='none' stroke='%233B82F6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ctext x='32' y='52' text-anchor='middle' font-family='Arial' font-size='11' font-weight='bold' fill='%23fff'%3EVPN%3C/text%3E%3C/svg%3E">
 <style>
@@ -116,12 +116,12 @@
       <rect x="28" y="84" width="40" height="1.5" fill="#FFFFFF" opacity=".55"/>
     </svg>
     <h1>WASL VPN</h1>
-    <p class="tag">تطبيق أندرويد بسيط لتشغيل كونفج dnstt، بدون إعلانات.</p>
+    <p class="tag">تطبيق أندرويد بسيط لتشغيل ملف إعداد dnstt، بدون إعلانات.</p>
   </header>
 
   <div class="cta">
-    <a class="btn" href="https://github.com/walidkishk/ledo-vpn/releases/latest/download/LEDO-VPN-latest.apk" rel="nofollow">تحميل التطبيق</a>
-    <p class="meta">الإصدار <b>1.37</b> · الحجم <b>11 ميجا</b> · أندرويد <b>5.0</b> وأحدث</p>
+    <a class="btn" id="dl" href="https://github.com/walidkishk/ledo-vpn/releases/latest/download/LEDO-VPN-latest.apk" rel="nofollow">تحميل التطبيق</a>
+    <p class="meta" id="verline">أحدث نسخة · أندرويد <b>5.0</b> وأحدث</p>
     <a class="allrel" href="https://github.com/walidkishk/ledo-vpn/releases">كل الإصدارات على GitHub</a>
   </div>
 
@@ -132,7 +132,7 @@
         <li><b>نزّل الملف</b><span>اضغط زر «تحميل التطبيق» فوق، واستنى التنزيل يخلص.</span></li>
         <li><b>افتح الملف واسمح بالتثبيت</b><span>لو النظام قال إن التثبيت من مصدر غير معروف، اختار «السماح» للتطبيق اللي فتح الملف (المتصفح أو مدير الملفات) وكمّل التثبيت.</span></li>
         <li><b>افتح WASL VPN</b><span>بعد التثبيت افتح التطبيق من الشاشة.</span></li>
-        <li><b>ضيف الكونفج بتاعك</b><span>روح لصفحة البيانات، اضغط «+»، وضيف الكونفج (ملف <code>.wvpn</code> أو <code>.json</code> أو <code>.txt</code>، أو اكتب بيانات السيرفر). تقدر تحفظ أكتر من حساب وتختار بينهم.</span></li>
+        <li><b>ضيف ملف الإعداد بتاعك</b><span>روح لصفحة البيانات، اضغط «+»، وضيف ملف إعداد dnstt (ملف <code>.wvpn</code> أو <code>.json</code> أو <code>.txt</code>، أو اكتب بيانات السيرفر). تقدر تحفظ أكتر من حساب وتختار بينهم.</span></li>
         <li><b>اتصل</b><span>ارجع للرئيسية واضغط زرار الاتصال. أول مرة النظام هيطلب إذن الـ VPN، وافق عليه.</span></li>
       </ol>
     </div>
@@ -142,7 +142,7 @@
     <h2>إيه اللي في التطبيق</h2>
     <div class="card">
       <ul class="feat">
-        <li>يشغّل كونفج dnstt على أندرويد 5.0 وأحدث، 32 بت و64 بت.</li>
+        <li>يشغّل ملف إعداد dnstt على أندرويد 5.0 وأحدث، 32 بت و64 بت.</li>
         <li>من غير إعلانات.</li>
         <li>أكتر من حساب محفوظ، وتختار اللي انت عايزه.</li>
         <li>شاشة واحدة: زرار اتصال وإيقاف، والبيانات، والسجل.</li>
@@ -151,7 +151,7 @@
         <li>السجل بيقول المسار اللي مشي عليه والبينج، وقياس سرعه تلقائي بعد الاتصال.</li>
       </ul>
     </div>
-    <p class="note">التطبيق بيشتغل بالكونفج بتاعك انت، ومحتاج كونفج dnstt شغال عشان يتصل.</p>
+    <p class="note">التطبيق بيشتغل بملف الإعداد بتاعك انت، ومحتاج ملف إعداد dnstt شغال عشان يتصل.</p>
   </section>
 
   <footer>
@@ -159,5 +159,27 @@
   </footer>
 
 </div>
+<script>
+(function(){
+  var meta=document.getElementById('verline'), dl=document.getElementById('dl');
+  if(!meta||!window.fetch) return;
+  var done=false;
+  var ctl=window.AbortController?new AbortController():null;
+  var timer=setTimeout(function(){ if(!done && ctl) ctl.abort(); }, 4500);
+  fetch('https://api.github.com/repos/walidkishk/ledo-vpn/releases/latest', ctl?{signal:ctl.signal}:{})
+    .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(j){
+      var tag=String(j.tag_name||'').replace(/^v/i,'');
+      if(!/^[0-9][0-9.]*$/.test(tag)) throw 0;
+      var apk=(j.assets||[]).filter(function(a){ return /\.apk$/i.test(a.name); })[0];
+      var latest=((j.assets||[]).filter(function(a){ return /-latest\.apk$/i.test(a.name); })[0])||apk;
+      var mb=apk&&apk.size?Math.round(apk.size/1048576):0;
+      meta.innerHTML='الإصدار <b>'+tag+'</b>'+(mb?' · الحجم <b>'+mb+' ميجا</b>':'')+' · أندرويد <b>5.0</b> وأحدث';
+      if(dl&&latest&&latest.browser_download_url){ dl.href=latest.browser_download_url; }
+      done=true; clearTimeout(timer);
+    })
+    .catch(function(){ /* keep the neutral line: no version shown */ });
+})();
+</script>
 </body>
 </html>
